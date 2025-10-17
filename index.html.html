@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rotina de Treino – Método 5 Dias</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    .tabs {
+      display: flex;
+      justify-content: center;
+      background: #222;
+    }
+
+    .tab {
+      cursor: pointer;
+      padding: 1rem 1.5rem;
+      color: #fff;
+      border: none;
+      outline: none;
+      background: none;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .tab:hover, .tab.active {
+      background: #ff3b3b;
+    }
+
+    .content {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 2rem;
+      animation: fadeIn 0.5s;
+    }
+
+    h2 {
+      color: #ff3b3b;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #111;
+      color: #aaa;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Método 5 Dias – Rotina de Treino</h1>
+    <p>Treine com inteligência. Clique em um dia da semana abaixo:</p>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showContent('segunda')">Segunda</button>
+    <button class="tab" onclick="showContent('terca')">Terça</button>
+    <button class="tab" onclick="showContent('quarta')">Quarta</button>
+    <button class="tab" onclick="showContent('quinta')">Quinta</button>
+    <button class="tab" onclick="showContent('sexta')">Sexta</button>
+  </div>
+
+  <div id="segunda" class="content">
+    <h2>💥 Segunda – Peito e Tríceps</h2>
+    <p><b>Objetivo:</b> desenvolver força e volume no peitoral e braços.</p>
+    <p><b>Por que treinar assim:</b> o tríceps auxilia naturalmente os movimentos de peito.</p>
+    <ul>
+      <li>Supino reto – base de força e volume</li>
+      <li>Supino inclinado – parte superior do peito</li>
+      <li>Crossover ou voador – isolamento e definição</li>
+      <li>Tríceps testa – fortalecimento do tríceps</li>
+      <li>Mergulho entre bancos – resistência e finalização</li>
+    </ul>
+  </div>
+
+  <div id="terca" class="content" style="display:none;">
+    <h2>💪 Terça – Costas e Bíceps</h2>
+    <p><b>Objetivo:</b> aumentar largura e espessura das costas e fortalecer os braços.</p>
+    <p><b>Por que treinar assim:</b> movimentos de puxar ativam costas e bíceps simultaneamente.</p>
+    <ul>
+      <li>Puxada frontal ou barra fixa – largura das costas</li>
+      <li>Remada curvada – espessura e força</li>
+      <li>Remada baixa – meio das costas</li>
+      <li>Rosca direta – volume do bíceps</li>
+      <li>Rosca alternada – equilíbrio entre os braços</li>
+    </ul>
+  </div>
+
+  <div id="quarta" class="content" style="display:none;">
+    <h2>🦵 Quarta – Pernas e Abdômen</h2>
+    <p><b>Objetivo:</b> fortalecer o corpo inteiro e melhorar equilíbrio.</p>
+    <p><b>Por que treinar assim:</b> pernas são o maior grupo muscular, estimulando hormônios de crescimento.</p>
+    <ul>
+      <li>Agachamento livre – base de força e crescimento</li>
+      <li>Leg press – quadríceps e glúteos</li>
+      <li>Cadeira flexora – isquiotibiais</li>
+      <li>Panturrilhas em pé – estabilidade e forma</li>
+      <li>Prancha abdominal – core e resistência</li>
+      <li>Abdominal infra – parte inferior do abdômen</li>
+    </ul>
+  </div>
+
+  <div id="quinta" class="content" style="display:none;">
+    <h2>💪 Quinta – Ombros e Trapézio</h2>
+    <p><b>Objetivo:</b> equilíbrio visual e prevenção de lesões.</p>
+    <p><b>Por que treinar assim:</b> ombros fortes estabilizam outros movimentos e melhoram postura.</p>
+    <ul>
+      <li>Desenvolvimento com halteres – força e volume</li>
+      <li>Elevação lateral – largura dos ombros</li>
+      <li>Elevação frontal – deltoide anterior</li>
+      <li>Encolhimento de ombros – trapézio</li>
+      <li>Face pull – postura e prevenção de lesões</li>
+    </ul>
+  </div>
+
+  <div id="sexta" class="content" style="display:none;">
+    <h2>⚡ Sexta – Full Body Funcional</h2>
+    <p><b>Objetivo:</b> ativar todos os músculos e melhorar resistência antes do descanso.</p>
+    <p><b>Por que treinar assim:</b> prepara o corpo para recuperação e mantém o metabolismo acelerado.</p>
+    <ul>
+      <li>Circuito: agachamento + flexão + remada – corpo todo</li>
+      <li>Stiff – posteriores e glúteos</li>
+      <li>Prancha lateral – equilíbrio e core</li>
+      <li>Burpees – resistência e cardio</li>
+      <li>Corrida leve ou bicicleta – finalização metabólica</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>© 2025 Método 5 Dias | Desenvolvido por Walison</p>
+  </footer>
+
+  <script>
+    function showContent(day) {
+      // esconde todos
+      document.querySelectorAll('.content').forEach(c => c.style.display = 'none');
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+
+      // mostra o selecionado
+      document.getElementById(day).style.display = 'block';
+      event.target.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
